@@ -1,0 +1,6 @@
+[submodule "portfolio-airflow-dbt-data-warehouse"]
+	path = portfolio-airflow-dbt-data-warehouse
+	url = https://github.com/hcslomeu/portfolio-airflow-dbt-data-warehouse.git
+[submodule "dbt/portfolio-airflow-dbt-data-warehouse"]
+	path = dbt/portfolio-airflow-dbt-data-warehouse
+	url = https://github.com/hcslomeu/portfolio-airflow-dbt-data-warehouse.git
