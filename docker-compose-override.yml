@@ -1,0 +1,7 @@
+services:
+  scheduler:
+    volumes:
+      - ./dbt/portfolio_airflow_dbt_data_warehouse/portfolio_dw:/usr/local/airflow/dbt/portfolio_dw
+  dag-processor:
+    volumes:
+      - ./dbt/portfolio_airflow_dbt_data_warehouse/portfolio_dw:/usr/local/airflow/dbt/portfolio_dw
